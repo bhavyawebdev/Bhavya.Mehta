@@ -1,4 +1,5 @@
-import { useState, useEffect, useRef } from 'react';
+/// <reference types="vite/client" />
+import { useState, useEffect, useRef, lazy, Suspense, ComponentType } from 'react';
 import { gsap } from 'gsap';
 
 import { Navbar } from './components/Navbar';
@@ -14,6 +15,18 @@ import { ResumeModal } from './components/ResumeModal';
 import { ExperienceItem } from './types';
 import { useTheme } from './hooks/useTheme';
 import EntryAnimation from './components/entryanimation';
+
+const portoChatModules = import.meta.env.DEV
+  ? import.meta.glob<{ PortoChat: ComponentType }>('./components/PortoChat.tsx')
+  : {};
+
+const PortoChat = portoChatModules['./components/PortoChat.tsx']
+  ? lazy(() =>
+      portoChatModules['./components/PortoChat.tsx']().then((m) => ({
+        default: m.PortoChat,
+      }))
+    )
+  : null;
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
@@ -183,6 +196,13 @@ export default function App() {
         isOpen={resumeModalOpen}
         onClose={() => setResumeModalOpen(false)}
       />
+
+      {/* Porto AI Assistant Chatbot (local dev only) */}
+      {PortoChat && (
+        <Suspense fallback={null}>
+          <PortoChat />
+        </Suspense>
+      )}
 
     </div>
   );

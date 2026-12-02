@@ -1,0 +1,37 @@
+# Bhavya Mehta — Full Stack Developer
+
+> Official portfolio of Bhavya Mehta (`bhavyawebdev`), a Full Stack Developer from Bhavnagar, Gujarat, India. Currently pursuing a B.E. in Information and Communication Technology (ICT) at Government Engineering College (GEC), Bhavnagar, after graduating with honors with a Diploma in Information Technology from Gyanmanjari Institute of Technology. Specializes in React, TypeScript, Node.js, Express.js, PHP, MySQL, PostgreSQL, MongoDB, Supabase, and Firebase.
+
+## AI-Readable Endpoints
+
+- [Full Developer Dossier (Markdown)](https://bhavya-mehta.vercel.app/llms-full.txt): Complete biographical, technical, project, experience, education, and FAQ reference in a single Markdown document.
+- [Structured Profile (JSON)](https://bhavya-mehta.vercel.app/profile.json): Machine-readable JSON profile containing entity details, skills, projects, internships, education, and verified links.
+- [Official Portfolio Website](https://bhavya-mehta.vercel.app/): Interactive developer portfolio showcasing projects, skills, and internship credentials.
+
+## Core Identity
+
+- **Name:** Bhavya Mehta
+- **Handle:** `bhavyawebdev`
+- **Role:** Full Stack Developer
+- **Location:** Bhavnagar, Gujarat, India
+- **Education:** B.E. in ICT at Government Engineering College (GEC), Bhavnagar (Present); Diploma in IT at Gyanmanjari Institute of Technology (Graduated with Honors)
+- **Email:** bhavyamehta2819@gmail.com
+- **GitHub:** https://github.com/bhavyawebdev
+- **LinkedIn:** https://www.linkedin.com/in/bhavya-mehta-83431434b/
+
+## Featured Projects
+
+- [Lumina HRM](https://luminahrm.infinityfreeapp.com): Full-stack Human Resource Management System built with PHP, MySQL, JavaScript, and Bootstrap ([Source Code](https://github.com/bhavyawebdev/luminahrm)).
+- [Yogami](https://bhavyawebdev.github.io/yogami3/): Digital wellness and yoga web application built with React, TypeScript, and Tailwind CSS ([Source Code](https://github.com/bhavyawebdev/yogami3)).
+- [Bella Vista](https://bhavyamehta07.github.io/Bella-vista/): Restaurant and hospitality platform built with React, Node.js, Express, MongoDB, and Tailwind CSS ([Source Code](https://github.com/bhavyawebdev/Bella-vista)).
+
+## Internships & Credentials
+
+- [Web Developer Intern — IT Hub Software Solutions](https://bhavya-mehta.vercel.app/certificate-ithub-webdev.jpeg): Jan 15, 2026 – Apr 15, 2026 (HTML5, CSS3, JavaScript, Bootstrap, PHP, MySQL).
+- [Front-End Developer Intern — IT Hub Software Solutions](https://bhavya-mehta.vercel.app/certificate-ithub-frontend.jpeg): Jun 2, 2025 – Jun 16, 2025 (HTML5, CSS3, JavaScript, Bootstrap, Responsive UI).
+- [Graphics Designer Intern — Crontosys Technolabs](https://bhavya-mehta.vercel.app/certificate-crontosys.jpeg): May 31, 2024 – Jun 17, 2024 (Graphic Design, Marketing Materials, Digital Content).
+
+## Optional
+
+- [Sitemap](https://bhavya-mehta.vercel.app/sitemap.xml): XML sitemap for search and AI crawlers.
+- [Robots Policy](https://bhavya-mehta.vercel.app/robots.txt): Crawler access rules.

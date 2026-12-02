@@ -1,15 +1,75 @@
+# Robots & AI Agent Access Policy — Bhavya Mehta Portfolio
+# AI-readable entrypoints:
+#   https://bhavya-mehta.vercel.app/llms.txt
+#   https://bhavya-mehta.vercel.app/llms-full.txt
+#   https://bhavya-mehta.vercel.app/profile.json
+
 User-agent: *
 Allow: /
-
-# Explicitly allow important media assets
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /profile.json
 Allow: /og-image.png
 Allow: /bhavya.jpg
 Allow: /certificate-crontosys.jpeg
 Allow: /certificate-ithub-frontend.jpeg
 Allow: /certificate-ithub-webdev.jpeg
+Disallow: /api/
 
-# Allow Googlebot-Image to index all images
+# OpenAI Search & Assistant Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude Crawlers
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity AI Crawlers
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google Gemini, Search & Image Crawlers
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
 User-agent: Googlebot-Image
+Allow: /
+
+# Bing, Apple, DuckDuckGo, Meta, Amazon & You.com AI Crawlers
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: YouBot
 Allow: /
 
 # Sitemap location

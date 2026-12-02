@@ -1,0 +1,136 @@
+{
+  "$schema": "https://schema.org/Person",
+  "version": "1.0.0",
+  "lastUpdated": "2026-12-02",
+  "identity": {
+    "name": "Bhavya Mehta",
+    "givenName": "Bhavya",
+    "familyName": "Mehta",
+    "handle": "bhavyawebdev",
+    "role": "Full Stack Developer",
+    "tagline": "Engineering high-performance web applications with modern frontend architectures and robust backend systems.",
+    "location": {
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "officialUrl": "https://bhavya-mehta.vercel.app/",
+    "llmsTxt": "https://bhavya-mehta.vercel.app/llms.txt",
+    "llmsFullTxt": "https://bhavya-mehta.vercel.app/llms-full.txt"
+  },
+  "contact": {
+    "email": "bhavyamehta2819@gmail.com",
+    "phone": "+91-6353861318",
+    "whatsapp": "+91-6353861318",
+    "github": "https://github.com/bhavyawebdev",
+    "linkedin": "https://www.linkedin.com/in/bhavya-mehta-83431434b/"
+  },
+  "education": [
+    {
+      "institution": "Government Engineering College (GEC), Bhavnagar",
+      "degree": "Bachelor of Engineering (B.E.)",
+      "field": "Information and Communication Technology (ICT)",
+      "status": "Currently Pursuing",
+      "period": "Present",
+      "highlights": [
+        "Specializing in Advanced Software Engineering, Cloud Architectures, and Communication Protocols",
+        "Engaging in technical research and collaborative full-stack projects",
+        "Refining cross-disciplinary engineering competencies"
+      ]
+    },
+    {
+      "institution": "Gyanmanjari Institute of Technology",
+      "degree": "Diploma Engineering",
+      "field": "Information Technology (IT)",
+      "status": "Graduated with Honors",
+      "period": "Completed",
+      "highlights": [
+        "Rigorous coursework in Data Structures, Algorithms, Web Technology, and Database Management",
+        "Completed multiple industry internships alongside academic curriculum",
+        "Built capstone full-stack web applications"
+      ]
+    }
+  ],
+  "skills": {
+    "frontend": ["HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript", "React", "Tailwind CSS", "Bootstrap", "GSAP", "Framer Motion"],
+    "backend": ["Node.js", "Express.js", "PHP"],
+    "databases": ["MySQL", "PostgreSQL", "MongoDB", "Supabase", "Firebase"],
+    "toolsAndCloud": ["Git", "GitHub", "Google Cloud", "Vercel", "ChatGPT / Gemini API / AI SDKs", "Canva", "Notion", "Slack", "AWS (Learning)"]
+  },
+  "projects": [
+    {
+      "id": "lumina-hrm",
+      "name": "Lumina HRM",
+      "category": "Full Stack",
+      "description": "A comprehensive Human Resource Management System designed for automated employee onboarding, attendance tracking, leave requests, and payroll workflows.",
+      "techStack": ["PHP", "MySQL", "JavaScript", "Bootstrap", "HR Tech"],
+      "liveUrl": "https://luminahrm.infinityfreeapp.com",
+      "githubUrl": "https://github.com/bhavyawebdev/luminahrm",
+      "highlights": [
+        "Live deployment serving active workforce workflows",
+        "Automated attendance tracking and leave management engine",
+        "Role-based access control (RBAC) for HR admins and employees"
+      ]
+    },
+    {
+      "id": "yogami",
+      "name": "Yogami",
+      "category": "Frontend",
+      "description": "A modern digital wellness and yoga web application providing personalized pose routines, guided meditation timers, and habit tracking.",
+      "techStack": ["React", "TypeScript", "Tailwind CSS", "Motion", "Wellness"],
+      "liveUrl": "https://bhavyawebdev.github.io/yogami3/",
+      "githubUrl": "https://github.com/bhavyawebdev/yogami3",
+      "highlights": [
+        "Interactive yoga pose dictionary with animated demonstrations",
+        "Personalized daily wellness streak counter and session log",
+        "Mobile-optimized fluid touch controls and dark mode theme"
+      ]
+    },
+    {
+      "id": "bella-vista",
+      "name": "Bella Vista",
+      "category": "Full Stack",
+      "description": "An elegant restaurant and hospitality web application featuring online table reservations, interactive culinary menus, and customer feedback management.",
+      "techStack": ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+      "liveUrl": "https://bhavyamehta07.github.io/Bella-vista/",
+      "githubUrl": "https://github.com/bhavyawebdev/Bella-vista",
+      "highlights": [
+        "Streamlined table booking system with instant reservation status",
+        "Interactive filterable menu by dietary preference and course",
+        "High-contrast editorial typography and responsive gallery"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "IT Hub Software Solutions",
+      "role": "Web Developer Intern",
+      "period": "January 15, 2026 – April 15, 2026",
+      "location": "Bhavnagar, Gujarat, India",
+      "mentor": "Mr. Piyush Danani",
+      "skillsUsed": ["HTML5", "CSS3", "JavaScript", "Bootstrap", "PHP", "MySQL"],
+      "certificateUrl": "https://bhavya-mehta.vercel.app/certificate-ithub-webdev.jpeg",
+      "issuedDate": "2026-04-15"
+    },
+    {
+      "company": "IT Hub Software Solutions",
+      "role": "Front-End Developer Intern",
+      "period": "June 2, 2025 – June 16, 2025",
+      "location": "Bhavnagar, Gujarat, India",
+      "mentor": "Mr. Piyush Danani",
+      "skillsUsed": ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Responsive UI"],
+      "certificateUrl": "https://bhavya-mehta.vercel.app/certificate-ithub-frontend.jpeg",
+      "issuedDate": "2025-06-16"
+    },
+    {
+      "company": "Crontosys Technolabs",
+      "role": "Graphics Designer Intern",
+      "period": "May 31, 2024 – June 17, 2024",
+      "location": "Bhavnagar, Gujarat, India",
+      "skillsUsed": ["Graphic Design", "Marketing Materials", "Digital Content", "Creative Collaboration", "Adobe Tools"],
+      "certificateUrl": "https://bhavya-mehta.vercel.app/certificate-crontosys.jpeg",
+      "issuedDate": "2024-06-17"
+    }
+  ]
+}

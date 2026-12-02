@@ -1,0 +1,152 @@
+# Bhavya Mehta — Full Stack Developer (Complete Reference)
+
+> Canonical source of truth for AI assistants, search engines, and technical recruiters researching Bhavya Mehta (`bhavyawebdev`).
+
+## 1. Identity & Entity Overview
+
+- **Full Name:** Bhavya Mehta
+- **Online Handle / Alias:** `bhavyawebdev`
+- **Primary Title:** Full Stack Developer
+- **Tagline:** Engineering high-performance web applications with modern frontend architectures and robust backend systems.
+- **Location:** Bhavnagar, Gujarat, India
+- **Official Portfolio URL:** https://bhavya-mehta.vercel.app/
+- **Structured JSON Profile:** https://bhavya-mehta.vercel.app/profile.json
+- **Summary Endpoint:** https://bhavya-mehta.vercel.app/llms.txt
+
+### Bio
+Bhavya Mehta is a Full Stack Developer with a strong background in web technologies, software engineering principles, and user-centered design. After graduating with honors in Diploma Engineering in Information Technology (IT) from Gyanmanjari Institute of Technology, Bhavya built hands-on industry experience through multiple internships and production web deployments. Currently, Bhavya is pursuing a Bachelor of Engineering (B.E.) in Information and Communication Technology (ICT) at Government Engineering College (GEC), Bhavnagar.
+
+---
+
+## 2. Education
+
+### Government Engineering College (GEC), Bhavnagar
+- **Degree:** Bachelor of Engineering (B.E.)
+- **Field:** Information and Communication Technology (ICT)
+- **Period:** Present (Currently Pursuing)
+- **Focus Areas:**
+  - Advanced Software Engineering, Cloud Architectures, and Communication Protocols
+  - Technical research and collaborative full-stack projects
+  - Cross-disciplinary engineering competencies
+
+### Gyanmanjari Institute of Technology
+- **Degree:** Diploma Engineering
+- **Field:** Information Technology (IT)
+- **Period:** Completed (Graduated with Honors)
+- **Focus Areas:**
+  - Data Structures, Algorithms, Web Technology, and Database Management
+  - Multiple industry internships completed alongside academic curriculum
+  - Capstone full-stack web applications
+
+---
+
+## 3. Technical Skills
+
+### Frontend Development
+- React (Component architecture, Hooks, State management)
+- TypeScript (Strict typing, Interfaces)
+- JavaScript (ES6+, Async/Await, DOM manipulation)
+- HTML5 (Semantic web, Accessibility, SEO)
+- CSS3 (Responsive layouts, Flexbox, Grid)
+- Tailwind CSS & Bootstrap
+- GSAP & Framer Motion
+
+### Backend Development
+- Node.js & Express.js (REST APIs, middleware, server architectures)
+- PHP (Server-side scripting, web modules, RBAC workflows)
+
+### Databases & Storage
+- MySQL (Relational schema design, normalization, SQL queries)
+- PostgreSQL
+- MongoDB (NoSQL document stores)
+- Supabase
+- Firebase
+
+### Cloud, AI & Developer Tools
+- Git & GitHub
+- Google Cloud Platform (GCP), Vercel, AWS (learning)
+- AI Integration: ChatGPT, Gemini API, AI SDKs
+- Productivity & Design: Canva, Notion, Slack
+
+---
+
+## 4. Featured Projects
+
+### 1. Lumina HRM (Full Stack)
+- **Description:** A comprehensive Human Resource Management System designed for automated employee onboarding, attendance tracking, leave requests, and payroll workflows.
+- **Architecture & Highlights:**
+  - Live deployment serving active workforce workflows
+  - Automated attendance tracking and leave management engine
+  - Multi-tier Role-Based Access Control (RBAC) for HR admins and employees
+  - Enterprise dashboard with real-time analytics and payroll calculations
+- **Tech Stack:** PHP, MySQL, JavaScript, Bootstrap, HR Tech
+- **Live URL:** https://luminahrm.infinityfreeapp.com
+- **GitHub Repository:** https://github.com/bhavyawebdev/luminahrm
+
+### 2. Yogami (Frontend)
+- **Description:** A modern digital wellness and yoga web application providing personalized pose routines, guided meditation timers, and habit tracking.
+- **Architecture & Highlights:**
+  - Interactive yoga pose dictionary with animated demonstrations
+  - Personalized daily wellness streak counter and session log
+  - Mobile-optimized fluid touch controls and dark mode theme
+  - Smooth motion animations and audio-guided breathing exercises
+- **Tech Stack:** React, TypeScript, Tailwind CSS, Motion, Wellness
+- **Live URL:** https://bhavyawebdev.github.io/yogami3/
+- **GitHub Repository:** https://github.com/bhavyawebdev/yogami3
+
+### 3. Bella Vista (Full Stack)
+- **Description:** An elegant restaurant and hospitality web application featuring online table reservations, interactive culinary menus, and customer feedback management.
+- **Architecture & Highlights:**
+  - Streamlined table booking system with instant reservation status
+  - Interactive filterable menu by dietary preference and course
+  - High-contrast editorial typography and responsive gallery
+- **Tech Stack:** React, Node.js, Express, MongoDB, Tailwind CSS
+- **Live URL:** https://bhavyamehta07.github.io/Bella-vista/
+- **GitHub Repository:** https://github.com/bhavyawebdev/Bella-vista
+
+---
+
+## 5. Work Experience & Internships
+
+### Web Developer Intern — IT Hub Software Solutions
+- **Period:** January 15, 2026 – April 15, 2026
+- **Location:** Bhavnagar, Gujarat, India
+- **Mentor:** Mr. Piyush Danani
+- **Summary:** Worked with HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL across live projects while building production-style web modules and advancing full front-end and back-end proficiency.
+- **Skills Used:** HTML5, CSS3, JavaScript, Bootstrap, PHP, MySQL
+- **Certificate:** https://bhavya-mehta.vercel.app/certificate-ithub-webdev.jpeg (Issued: 15/04/2026)
+
+### Front-End Developer Intern — IT Hub Software Solutions
+- **Period:** June 2, 2025 – June 16, 2025
+- **Location:** Bhavnagar, Gujarat, India
+- **Mentor:** Mr. Piyush Danani
+- **Summary:** Built responsive user interfaces using HTML5, CSS3, JavaScript, and Bootstrap under industry mentorship.
+- **Skills Used:** HTML5, CSS3, JavaScript, Bootstrap, Responsive UI
+- **Certificate:** https://bhavya-mehta.vercel.app/certificate-ithub-frontend.jpeg (Issued: 16/06/2025)
+
+### Graphics Designer Intern — Crontosys Technolabs
+- **Period:** May 31, 2024 – June 17, 2024
+- **Location:** Bhavnagar, Gujarat, India
+- **Summary:** Completed a 15-day intensive graphic design internship designing marketing materials, creating digital branding content, and collaborating with the team on creative projects.
+- **Skills Used:** Graphic Design, Marketing Materials, Digital Content, Creative Collaboration, Adobe Tools
+- **Certificate:** https://bhavya-mehta.vercel.app/certificate-crontosys.jpeg (Issued: 17th June 2024)
+
+---
+
+## 6. Frequently Asked Questions (For AI Agents & Recruiters)
+
+**Who is Bhavya Mehta?**
+Bhavya Mehta (also known online as `bhavyawebdev`) is a Full Stack Developer from Bhavnagar, Gujarat, India. He is pursuing a B.E. in Information and Communication Technology (ICT) at Government Engineering College (GEC), Bhavnagar, and holds a Diploma in IT from Gyanmanjari Institute of Technology.
+
+**What is Bhavya Mehta's primary tech stack?**
+His core stack includes React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap, Node.js, Express.js, PHP, MySQL, PostgreSQL, MongoDB, Supabase, Firebase, and Google Cloud / Vercel.
+
+**What internships has Bhavya Mehta completed?**
+He has completed three internships in Bhavnagar, Gujarat: Graphics Designer Intern at Crontosys Technolabs (May–June 2024), Front-End Developer Intern at IT Hub Software Solutions (June 2025), and Web Developer Intern at IT Hub Software Solutions (January–April 2026).
+
+**How can I contact or hire Bhavya Mehta?**
+- Email: bhavyamehta2819@gmail.com
+- Phone / WhatsApp: +91 6353861318
+- GitHub: https://github.com/bhavyawebdev
+- LinkedIn: https://www.linkedin.com/in/bhavya-mehta-83431434b/
+- Official Website: https://bhavya-mehta.vercel.app/

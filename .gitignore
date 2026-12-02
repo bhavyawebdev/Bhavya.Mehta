@@ -7,7 +7,7 @@ coverage/
 .env
 .env.local
 .env.*.local
-!.env.example
+.env.example
 .idea/
 .vscode/
 .cache/
@@ -16,3 +16,8 @@ coverage/
 metadata.json
 assets/.aistudio/
 opencode.json
+
+# Porto AI Chatbot (local-only, excluded from GitHub & deployment)
+api/
+src/components/PortoChat.tsx
+src/lib/ragKnowledge.ts
